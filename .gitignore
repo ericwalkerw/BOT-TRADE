@@ -1,0 +1,22 @@
+# Environment variables
+.env
+.env.local
+
+# API keys và secrets
+*_key.txt
+*_secret.txt
+
+# Logs
+logs/
+*.log
+
+# Node modules
+node_modules/
+
+# Data files
+data/*.json
+!data/example.json
+
+# OS files
+.DS_Store
+Thumbs.db
